@@ -1,0 +1,19 @@
+display_name: "电子交易平台招投标商机雷达"
+display_name_en: "Electronic Trading Platform Tender Opportunity Radar"
+short_description: "发现电子交易平台招投标线索，核验交易类型、对接系统与合规模块"
+description: "查询电子交易平台、公共资源交易平台与电子招投标、电子采购系统的采购、中标及采购意向公告，覆盖交易、服务、监管三平台及不见面开标、远程异地评标、电子保函、专家抽取、电子竞价、全流程电子化交易的新建、升级、替换与运维；具体交易类型、功能模块、对接系统、技术规范、部署方式、并发与许可数量以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，按需核验建设性质、覆盖范围、接口对接、数据迁移、信创与等保与密评及金额口径，分析默认近6个月有限样本。区分公共资源交易平台、企业电子采购交易平台与要素产权交易平台；电子发票、电子印章、电子证照、电子元器件采购、电商零售平台、证券期货交易系统及支付清算系统不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $electronic-trading-platform-tender-opportunity-radar 查找电子交易平台招投标商机，并依据公告核验交易类型、功能模块、与上级平台及政务系统的对接范围、技术规范引用及信创与等保要求。"
+examples_zh:
+  - "查全国近30天电子交易平台采购公告，先看第1页。"
+  - "核验这份招标是否明确写出电子交易平台覆盖的交易类型、功能模块、与省市平台及政务系统的对接范围、技术规范引用及信创与等保与密评要求。"
+  - "分析近6个月电子交易平台招投标公告的地区分布，区分公共资源交易平台、企业电子采购交易平台与要素产权交易平台，说明样本范围与限制。"
+examples_en:
+  - "Find electronic trading platform procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the trading types, modules, interfaces with provincial or municipal platforms and government systems, referenced technical standards, and security compliance requirements for the electronic trading platform."
+  - "Analyze the regional distribution of electronic trading platform tenders over the last six months, separating public resource trading, enterprise e-procurement and asset-rights trading platforms, and state the sample limits."
+interface:
+  display_name: "电子交易平台招投标商机雷达"
+  short_description: "发现电子交易平台招投标线索，核验交易类型、对接系统与合规模块"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $electronic-trading-platform-tender-opportunity-radar 查找并核验电子交易平台招投标商机。"
